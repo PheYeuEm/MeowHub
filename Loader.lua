@@ -1,4 +1,4 @@
-local BASE_URL = "https://raw.githubusercontent.com/TaoLaPheDepZai/MeowHub/"
+local BASE_URL = "https://raw.githubusercontent.com/TaoLaPheDepZai/MeowHub/refs/heads/main/"
 local DEFAULT_ROUTE = "mainbf"
 local function getRoute()
 	local route = getgenv().MeowHubRoute or DEFAULT_ROUTE
